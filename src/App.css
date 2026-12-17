@@ -1,0 +1,32 @@
+.app {
+  width: 100%;
+  min-height: 100vh;
+}
+
+.not-found {
+  max-width: 600px;
+  margin: 64px auto;
+  padding: 24px;
+  text-align: center;
+}
+
+.not-found h1 {
+  font-size: 1.75rem;
+  color: #0f172a;
+  margin-bottom: 8px;
+}
+
+.not-found p {
+  color: #475569;
+  margin-bottom: 16px;
+}
+
+.not-found a {
+  color: #2563eb;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.not-found a:hover {
+  text-decoration: underline;
+}
